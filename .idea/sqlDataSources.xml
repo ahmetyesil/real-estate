@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DdlMappings">
+    <mapping uuid="dcc2ba45-55ff-4f8d-afb1-946bad701c9a" name="database Mapping">
+      <data-sources db="331f2b97-5a3d-415f-8d9f-0cf1ffedb903" ddl="4f21ed46-2481-460d-8d33-499e82c901a4" />
+    </mapping>
+  </component>
+  <component name="SqlDataSourceStorage">
+    <option name="dataSources">
+      <list>
+        <State>
+          <option name="id" value="4f21ed46-2481-460d-8d33-499e82c901a4" />
+          <option name="name" value="database (DDL)" />
+          <option name="dbmsName" value="SQLITE" />
+          <option name="urls">
+            <array />
+          </option>
+          <option name="outLayout" value="File per object by schema.groovy" />
+        </State>
+      </list>
+    </option>
+  </component>
+</project>
